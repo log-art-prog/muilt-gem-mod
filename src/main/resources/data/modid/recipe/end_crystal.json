@@ -1,0 +1,41 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "ABC",
+    "DEF",
+    "GHI"
+  ],
+  "key": {
+    "A": {
+      "item": "modid:healing_crystal"
+    },
+    "B": {
+      "item": "modid:attack_gem"
+    },
+    "C": {
+      "item": "modid:speed_gem"
+    },
+    "D": {
+      "item": "modid:strength_gem"
+    },
+    "E": {
+      "item": "modid:fire_gem"
+    },
+    "F": {
+      "item": "modid:wither_gem"
+    },
+    "G": {
+      "item": "modid:levitation_gem"
+    },
+    "H": {
+      "item": "modid:resistance_gem"
+    },
+    "I": {
+      "item": "modid:water_gem"
+    }
+  },
+  "result": {
+    "item": "modid:end_crystal",
+    "count": 1
+  }
+}

@@ -1,0 +1,12 @@
+{
+  "item.modid.healing_crystal": "治疗宝石",
+  "item.modid.attack_gem": "攻击宝石",
+  "item.modid.speed_gem": "速度宝石",
+  "item.modid.strength_gem": "力量宝石",
+  "item.modid.fire_gem": "抗火宝石",
+  "item.modid.wither_gem": "凋零宝石",
+  "item.modid.levitation_gem": "浮空宝石",
+  "item.modid.resistance_gem": "抗性宝石",
+  "item.modid.water_gem": "水下呼吸宝石",
+  "item.modid.end_crystal": "终焉结晶"
+}
